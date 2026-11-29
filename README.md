@@ -80,6 +80,11 @@ Here are some badges to celebrate the Marketing Courses I have undertaken
 
 ### Talks
 
+- GitHub Agentic Developer Course | [GH Agentic Developer](https://codess-aus.github.io/Agentic-AI-Developer-Course/)
+- GHCP Lumen | [AI Hackathon Entry - Lumen](https://codess-aus.github.io/GHCP-Lumen/)
+- GHCP Akar | [AI Hackathon Entry - AKAR](https://codess-aus.github.io/MicrosoftCopilot-Akar/)
+- GHCP AEGIS | [AI Hackathon Entry - AEGIS](https://codess-aus.github.io/OpenAI-AEGIS/)
+- GHCP Heartbeat | [AI Hackathon Entry - Heartbeat](https://codess-aus.github.io/GHCP-Heartbeat/)
 - Day in a Student Life | [Student Workshop](https://codess-aus.github.io/day-in-a-students-life/)
 - GitHub Copilot Agents | [Agents](https://codess-aus.github.io/GitHub-Copilot-Agents/)
 - WiTWA Conference 2026 | [From Friction to Flow](https://codess-aus.github.io/WiTWA-From-Friction-To-Flow/)

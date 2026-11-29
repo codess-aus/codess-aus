@@ -81,6 +81,7 @@ Here are some badges to celebrate the Marketing Courses I have undertaken
 ### Talks
 
 - GitHub Agentic Developer Course | [GH Agentic Developer](https://codess-aus.github.io/Agentic-AI-Developer-Course/)
+- GHCP Hackathon Showcase Website | [GHCP Showcase Portal](https://aka.ms/COMSSA2026)
 - GHCP Lumen | [AI Hackathon Entry - Lumen](https://codess-aus.github.io/GHCP-Lumen/)
 - GHCP Akar | [AI Hackathon Entry - AKAR](https://codess-aus.github.io/MicrosoftCopilot-Akar/)
 - GHCP AEGIS | [AI Hackathon Entry - AEGIS](https://codess-aus.github.io/OpenAI-AEGIS/)

@@ -80,6 +80,8 @@ Here are some badges to celebrate the Marketing Courses I have undertaken
 
 ### Talks
 
+- DDDBrisbane 2026 | [From Friction to Flow]
+- Perth Open Summit AI | [[Locknote: 4 Workflows worth stealing](https://codess-aus.github.io/OpenSummitAIPerth-Locknote/)
 - GitHub Agentic Developer Course | [GH Agentic Developer](https://codess-aus.github.io/Agentic-AI-Developer-Course/)
 - GHCP Hackathon Showcase Website | [GHCP Showcase Portal](https://aka.ms/COMSSA2026)
 - GHCP Lumen | [AI Hackathon Entry - Lumen](https://codess-aus.github.io/GHCP-Lumen/)

@@ -80,6 +80,7 @@ Here are some badges to celebrate the Marketing Courses I have undertaken
 
 ### Talks
 
+- AI Disrupt 2026 | [Building the AI Native Cloud](https://codess-aus.github.io/AIDisrupt-AINativeCloud/)
 - DDDBrisbane 2026 | [From Friction to Flow](https://codess-aus.github.io/DDDBrisbane-From-Friction-To-Flow/)
 - Perth Open Summit AI | [[Locknote: 4 Workflows worth stealing](https://codess-aus.github.io/OpenSummitAIPerth-Locknote/)
 - GitHub Agentic Developer Course | [GH Agentic Developer](https://codess-aus.github.io/Agentic-AI-Developer-Course/)

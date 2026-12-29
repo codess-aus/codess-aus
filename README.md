@@ -80,10 +80,11 @@ Here are some badges to celebrate the Marketing Courses I have undertaken
 
 ### Talks
 
+- Enhancing Operational Efficiency with Agentic AI | [GH700 Agentic AI Business Professional](https://codess-aus.github.io/GH700-PrepClass/)
 - AI Disrupt 2026 | [Building the AI Native Cloud](https://codess-aus.github.io/AIDisrupt-AINativeCloud/)
 - DDDBrisbane 2026 | [From Friction to Flow](https://codess-aus.github.io/DDDBrisbane-From-Friction-To-Flow/)
 - Perth Open Summit AI | [[Locknote: 4 Workflows worth stealing](https://codess-aus.github.io/OpenSummitAIPerth-Locknote/)
-- GitHub Agentic Developer Course | [GH Agentic Developer](https://codess-aus.github.io/Agentic-AI-Developer-Course/)
+- GitHub Agentic Developer Course | [GH Agentic Developer GH600](https://codess-aus.github.io/Agentic-AI-Developer-Course/)
 - GHCP Hackathon Showcase Website | [GHCP Showcase Portal](https://aka.ms/COMSSA2026)
 - GHCP Lumen | [AI Hackathon Entry - Lumen](https://codess-aus.github.io/GHCP-Lumen/)
 - GHCP Akar | [AI Hackathon Entry - AKAR](https://codess-aus.github.io/MicrosoftCopilot-Akar/)

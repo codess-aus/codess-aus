@@ -50,6 +50,9 @@ These are some of my Microsoft Certifications.  Check out my training notes in m
 |:---:|:---:|:---:|:---:|:---:|:---:| 
 |![DP100](https://github.com/msandfor/msandfor/blob/main/assets/azure-data-scientist-associate-600x600.png)|![GitHub Foundations](https://github.com/codess-aus/codess-aus/blob/ce83e087d2b1eea131805ddc22e813e740e68c60/assets/github-foundations.png)|![AI100](https://github.com/msandfor/msandfor/blob/main/assets/azure-ai-engineer-600x600.png)|![AI900](https://github.com/msandfor/msandfor/blob/main/assets/azure-ai-fundamentals-600x600.png)|![AZ220](https://github.com/codess-aus/codess-aus/blob/main/assets/specialty-azure-iot-developer-600x600.png)|![GitHub Copilot](https://github.com/codess-aus/codess-aus/blob/f6aee293caff3b5db625d82a51f0c0894746ab31/assets/github-copilot.svg)|
 
+- [**Agentic AI Developer**](https://learn.microsoft.com/en-us/users/techgirlwa/credentials/certification/agentic-ai-developer?tab=applied-skills-tab)
+- [**AI Transformation Leader**](https://learn.microsoft.com/en-us/users/techgirlwa/credentials/certification/ai-transformation-leader?tab=applied-skills-tab)
+
 ## Leadership Certifications
 
 Everyone should try and do some courses on Accessibility, on Diversity, on Mentoring and Coaching and on Change if you can - I recommend each of these programs

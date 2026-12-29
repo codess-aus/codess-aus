@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="none"/>
+  <path d="M300 58L500 132V324C500 425 419 492 300 542C181 492 100 425 100 324V132Z" fill="#071d49" stroke="#0078d4" stroke-width="18"/>
+  <path d="M300 90L470 153V317C470 397 409 454 300 501C191 454 130 397 130 317V153Z" fill="#113c78" stroke="#50a0ff" stroke-width="8"/>
+  <text x="300" y="205" text-anchor="middle" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="700">Microsoft Certified</text>
+  <text x="300" y="285" text-anchor="middle" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="700">AI</text>
+  <text x="300" y="340" text-anchor="middle" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="700">Transformation</text>
+  <text x="300" y="395" text-anchor="middle" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="700">Leader</text>
+</svg>
